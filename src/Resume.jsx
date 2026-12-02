@@ -339,7 +339,7 @@ const Research = () => (
 const Learning = ({ detailed }) => {
   const { title, subtitle, items } = resume.learning;
   return (
-    <section>
+    <section className={detailed ? 'page-break' : undefined}>
       <h2>
         {title} <span className="subtitle">{subtitle}</span>
       </h2>

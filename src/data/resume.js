@@ -9,7 +9,7 @@
 const resume = {
   name: 'Ajay Singh Raghav',
   headline: 'Pre-Sales Advisory Solutions Architect',
-  lastUpdated: 'November 9, 2026',
+  lastUpdated: 'December 2, 2026',
   site: 'https://ajayraghav37.vercel.app',
   location: 'Gurugram/Delhi NCR, India',
   contact: {
@@ -29,10 +29,10 @@ const resume = {
     socialHandle: '@ajayRaghav37',
   },
 
-  // Aggregates below are derived from the MongoDB segments: NARR 4.8 + 2.2 + 4.7,
-  // opportunities 37 + 32 + 73, largest team led at Sopra Steria = 25.
+  // Aggregates below are derived from the MongoDB segments: NARR (4.8 + 1.23 FY27 Q4 so far) + 2.2 + 4.7 = 12.9,
+  // opportunities 37 + 5 + 32 + 73, largest team led at Sopra Steria = 25.
   summary:
-    'Pre-sales Solutions Architect with 12+ years in software, including nearly five at MongoDB serving enterprise and digital-native accounts in India. Contributed to **$11.7M NARR** across 140+ opportunities, with aligned AEs attaining **180–248%** of quota, and prevented **$3.1M+** in churn. Previously led teams of up to 25 developers at Sopra Steria building a **€10M+** AI/ML product suite. Holds all four MongoDB associate certifications, plus AWS and GCP.',
+    'Pre-sales Solutions Architect with 12+ years in software, including nearly five at MongoDB serving enterprise and digital-native accounts in India. Contributed to **$12.9M NARR** across 140+ opportunities, with aligned AEs attaining **180–248%** of quota, and prevented **$3.1M+** in churn. Previously led teams of up to 25 developers at Sopra Steria building a **€10M+** AI/ML product suite. Holds all four MongoDB associate certifications, plus AWS and GCP.',
 
   experience: [
     {
@@ -67,10 +67,16 @@ const resume = {
           start: 'May 2025',
           end: 'Present',
           role: 'Advisory Solutions Architect (since Aug 2025)',
-          tools: 'MongoDB Atlas and EA, SFDC, Tableau, Google Workspace, AI tools for dev & research',
+          tools: 'MongoDB Atlas and EA, SFDC, Tableau, Google Workspace, AI tools for dev & research (Cursor, Glean, etc.)',
           bullets: [
-            { text: 'Aligned to 1 AE; **180% average attainment over 6 quarters** (FY26 Q2 – FY27 Q3).', brief: true },
-            { text: "**$4.8M NARR** from 37 opportunities across 27 accounts; became the team's Retail SME.", brief: true },
+            {
+              text: 'Aligned to 1 AE; **180% average attainment over 6 quarters** (FY26 Q2 – FY27 Q3); **301% quarter-to-date** in FY27 Q4.',
+              brief: 'Aligned to 1 AE; **180% average over 6 quarters** (FY26 Q2 – FY27 Q3); **301% quarter-to-date** in FY27 Q4.',
+            },
+            {
+              text: "**$4.8M NARR** from 37 opportunities across 27 accounts through FY27 Q3, plus **$1.23M NARR** from 5 new opportunities in FY27 Q4 so far, with no new accounts; became the team's Retail SME.",
+              brief: "**$4.8M NARR** from 37 opportunities, 27 accounts; **+$1.23M** and 5 opportunities in FY27 Q4 so far; Retail SME.",
+            },
             {
               text: 'Prevented **$3.1M+ churn** in crucial accounts against Firestore, Percona and MongoDB Community, averting cascading losses.',
               brief: 'Prevented **$3.1M+ churn** against Firestore, Percona and MongoDB Community.',
@@ -108,7 +114,7 @@ const resume = {
           start: 'Nov 2021',
           end: 'Sep 2023',
           role: 'Solutions Architect (Nov 2021 – Jan 2024)',
-          tools: 'MongoDB Atlas, SFDC, Tableau, Google Workspace, MERN',
+          tools: 'SFDC, Tableau, Google Workspace, MERN',
           bullets: [
             { text: 'Aligned to 5–8 AEs; **240% average attainment over 8 quarters** (FY22 Q4 – FY24 Q3).', brief: true },
             { text: '**$4.7M NARR** from 73 opportunities across 200+ accounts.', brief: true },
@@ -554,7 +560,7 @@ const resume = {
 
   personal: [
     { label: 'Languages', value: 'Fluent in Hindi and English' },
-    { label: 'Hobbies', value: 'Recreational mathematics, cricket, table tennis, travelling, programming, chess and music.' },
+    { label: 'Hobbies', value: 'Astrophotography, travelling, music, chess, cricket, mathematics, algorithms, programming and table tennis.' },
     { label: 'Active visas', value: 'USA R B1/B2 (exp. 2028), Singapore MJV (exp. 2028)' },
     { label: 'Past visas', value: "Schengen Type C (France, Finland), UK Type C, Ireland Short Stay 'C' (Business)" },
   ],

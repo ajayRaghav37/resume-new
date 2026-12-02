@@ -416,6 +416,11 @@ dl.kv dd {
     break-inside: avoid;
   }
 
+  /* Detailed resume: start Learning on a fresh page so it is not split. */
+  .page-break {
+    break-before: page;
+  }
+
   p {
     orphans: 2;
     widows: 2;
